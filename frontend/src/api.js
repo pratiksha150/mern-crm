@@ -29,6 +29,7 @@ export const customersApi = {
 
 export const statsApi = {
 	leadsByStatus: () => api.get('/stats/leads-by-status'),
+	leadValueByStatus: () => api.get('/stats/lead-value-by-status'),
 };
 
 
